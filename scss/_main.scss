@@ -1,0 +1,14 @@
+@use "settings" as *;
+@use "mixin" as m;
+@use "animations" as a;
+
+body {
+    background-color: #fff;
+}
+
+.slideLeft:hover {
+    overflow: hidden;
+    img {
+    @include a.SlideLeft;
+    }
+}

@@ -1,0 +1,101 @@
+body {
+  font: Arial sans-serif;
+}
+
+header, main {
+  width: 80vw;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+img {
+  max-width: 100%;
+}
+
+p {
+  font-size: 14px;
+}
+
+h1 {
+  font-size: 48px;
+  color: #ff0000;
+}
+
+h2 {
+  font-size: 27px;
+  color: #ff0000;
+}
+
+h3 {
+  font-size: 25px;
+  color: #ff0000;
+}
+
+h4 {
+  font-size: 18px;
+  color: #ff0000;
+}
+
+.btn {
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+}
+.btn:hover {
+  background-color: #0000ff;
+  color: #ff0000;
+}
+.btn:active {
+  background-color: #000;
+}
+
+.rows {
+  display: flex;
+  flex-direction: row;
+}
+.rows.wrap {
+  flex-wrap: wrap;
+}
+.rows.width-1 .col {
+  width: 100%;
+  box-sizing: border-box;
+}
+.rows.width-2 .col {
+  width: 50%;
+  box-sizing: border-box;
+}
+.rows.width-3 .col {
+  width: 33.3333333333%;
+  box-sizing: border-box;
+}
+.rows.width-4 .col {
+  width: 25%;
+  box-sizing: border-box;
+}
+.rows.width-5 .col {
+  width: 20%;
+  box-sizing: border-box;
+}
+.rows.width-6 .col {
+  width: 16.6666666667%;
+  box-sizing: border-box;
+}
+
+@keyframes KeySlideLeft {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(0%);
+  }
+}
+body {
+  background-color: #fff;
+}
+
+.slideLeft:hover {
+  overflow: hidden;
+}
+.slideLeft:hover img {
+  animation: KeySlideLeft 1s;
+}/*# sourceMappingURL=style.css.map */

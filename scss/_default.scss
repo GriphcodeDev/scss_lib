@@ -1,0 +1,60 @@
+@use "settings" as *;
+@use "mixin" as *;
+
+body {
+    font: $font;
+}
+
+header, main {
+    width: $width;
+    max-width: $max-width;
+    @if $center {
+        margin: 0 auto;
+    }
+}
+
+img {
+    max-width: 100%;
+}
+
+p {
+    font-size: $textsize;
+}
+
+@for $i from 1 through length($header-sizes) {
+    h#{$i} {
+        font-size: nth($header-sizes, $i);
+        color: $mainColor
+    }
+}
+
+.btn {
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+
+    &:hover {
+        background-color: $secondColor;
+        color: $mainColor
+    }
+    &:active {
+        background-color: #000;
+    }
+}
+
+.rows {
+    display: flex;
+    flex-direction: row;
+    &.wrap {
+        flex-wrap: wrap;
+    }
+    @for $i from 1 through 6 {
+        &.width-#{$i} {
+            .col {
+                width: calc(100%/$i);
+                box-sizing: border-box;
+            }
+        }
+    }
+
+}
